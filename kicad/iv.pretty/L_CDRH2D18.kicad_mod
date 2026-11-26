@@ -1,0 +1,132 @@
+(footprint "L_CDRH2D18"
+	(version 20260206)
+	(generator "zeroerrata")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Sumida CDRH2D18 3 x 3 x 2 mm shielded inductor (LCSC C2454210 land pattern)")
+	(property "Reference" "REF**"
+		(at 0 -2.90994 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L3.0-W3.0_CDRH2D18-HPNP"
+		(at 0 2.90994 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.5 1.5)
+		(end -1.5 -0.1705)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "976969d1-1f23-5d41-beef-3f61c4e5bae5")
+	)
+	(fp_line
+		(start -0.1705 -1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eee5214a-b553-5dee-afaf-78f45316736f")
+	)
+	(fp_line
+		(start 0.1705 1.5)
+		(end -1.5 1.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ad94000-0fd8-5d41-9456-f30f3bb5dcbe")
+	)
+	(fp_line
+		(start 1.5 -1.5)
+		(end 1.5 0.1705)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f5890e7-80ec-5fde-9994-1a987736092a")
+	)
+	(fp_poly
+		(pts
+			(xy 0.799998 -1.599997) (xy 1.599997 -1.599997) (xy 1.599997 -0.799998)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts
+			(xy -1.499997 -1.499997) (xy 1.499997 -1.499997) (xy 1.499997 1.499997) (xy -1.499997 1.499997)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.059942 -1.059942 45)
+		(size 1.299997 1.299997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 1.059942 1.059942 45)
+		(size 1.299997 1.299997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(embedded_fonts no)
+)

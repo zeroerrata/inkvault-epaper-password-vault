@@ -1,0 +1,202 @@
+(footprint "SW_MSK12C02"
+	(version 20260206)
+	(generator "zeroerrata")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MSK12C02 side-actuated SPDT slide switch (LCSC C431540 land pattern): 1 / 2 (common) / 3, shell pads mechanical; the lever at +y over the board edge")
+	(property "Reference" "REF**"
+		(at 0 -3.662022 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW-TH_MSK12C02"
+		(at 0 4.730016 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.4 0.0441)
+		(end -3.4 1.0541)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "700facfc-8a1a-5a3f-8318-dabb600c76a5")
+	)
+	(fp_line
+		(start -1.499997 -0.949935)
+		(end 0 -0.949935)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.4 0.0441)
+		(end 3.4 1.0541)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f94d777-8e28-5245-b61f-db0d51a24ab3")
+	)
+	(fp_circle
+		(center -3.999992 -1.855978)
+		(end -3.97002 -1.855978)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+	)
+	(fp_circle
+		(center -1.49987 0.550164)
+		(end -1.309878 0.550164)
+		(stroke
+			(width 0.380009)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+	)
+	(fp_circle
+		(center 1.500124 0.550164)
+		(end 1.690116 0.550164)
+		(stroke
+			(width 0.380009)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts
+			(xy -0.215011 2.404999) (xy -0.215011 2.775001) (xy -1.434998 2.775001) (xy -1.434998 3.044977) (xy -1.435024 3.044977)
+			(xy -1.905 2.575001) (xy -1.434998 2.175002) (xy -1.434998 2.414981)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts
+			(xy 0.099974 1.950034) (xy 0.099974 3.399993) (xy 1.499972 3.399993) (xy 1.499972 1.799996) (xy 1.299972 1.799996)
+			(xy 1.299972 3.199994) (xy 0.299974 3.199994) (xy 0.299974 1.799996) (xy 0.099974 1.799996)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts
+			(xy -3.299892 -0.905942) (xy 3.30012 -0.905942) (xy 3.30012 1.894053) (xy 1.500073 1.894053) (xy 1.500073 3.344037)
+			(xy 0.800151 3.344037) (xy 0.100101 3.344037) (xy 0.100101 1.894053) (xy -3.299892 1.894053)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -1.49987 0.550164)
+		(size 0.900024 0.900024)
+		(drill 0.900024)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.500124 0.550164)
+		(size 0.900024 0.900024)
+		(drill 0.900024)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" smd rect
+		(at -2.249932 -1.700022 90)
+		(size 1.524 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 0.750062 -1.700022 90)
+		(size 1.524 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 2.249932 -1.700022 90)
+		(size 1.524 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" smd rect
+		(at -3.599942 -0.599948 180)
+		(size 1.199998 0.699999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" smd rect
+		(at -3.599942 1.700022 180)
+		(size 1.199998 0.699999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" smd rect
+		(at 3.599942 -0.599948 180)
+		(size 1.199998 0.699999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" smd rect
+		(at 3.599942 1.700022 180)
+		(size 1.199998 0.699999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,71 @@
+(version 1)
+# Fab minimums live in Board Setup > Constraints (JLCPCB standard + margin). These rules add intent.
+
+# --- power: never thinner than 0.3 mm, except a short neck-down into fine-pitch pads
+(rule "power_min_width"
+  (condition "A.NetClass == 'Power'")
+  (constraint track_width (min 0.3mm) (opt 0.5mm)))
+(rule "hv_clearance_outer"
+  (layer outer)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.6mm)))
+(rule "hv_clearance_inner"
+  (layer inner)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.3mm)))
+
+# --- USB 2.0 pairs: few vias, tight intra-pair skew
+(rule "rf_no_vias"
+  (condition "A.NetClass == 'RF50'")
+  (constraint via_count (max 0)))
+(rule "rf_outer_only"
+  (layer inner)
+  (condition "A.NetClass == 'RF50'")
+  (constraint disallow track))
+(rule "rf_clearance"
+  (condition "A.NetClass == 'RF50' && B.NetClass != 'RF50'")
+  (constraint clearance (min 0.3mm)))
+
+# --- mechanical: copper keeps away from NPTH (screw heads, bosses)
+(rule "npth_to_copper"
+  (condition "A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_clearance (min 0.4mm)))
+
+(rule "in1_gnd_plane_no_tracks"
+  (layer "In1.Cu")
+  (constraint disallow track))
+(rule "rf50_outer_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'RF50'")
+  (constraint track_width (min 0.33mm) (opt 0.35mm) (max 0.37mm)))
+
+# --- board rules (inkvault)
+# owner's fab limits: no track below 0.2 mm anywhere (the template's 0.127 mm fan-out rule is removed)
+(rule "track_min_owner"
+  (condition "A.Type == 'Track'")
+  (constraint track_width (min 0.2mm)))
+# USB 2.0 pair, 90 ohm on B.Cu over In2 GND: 0.29 / 0.2 mm; the skew of the signal path is checked by
+(rule "usb90_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'USB90'")
+  (constraint track_width (min 0.27mm) (opt 0.29mm) (max 0.31mm)))
+# the USB-C row tie B6 -> A6 adds two vias to one line of the pair at the receptacle
+(rule "usb_via_budget"
+  (condition "A.NetClass == 'USB90'")
+  (constraint via_count (max 2)))
+(rule "usb_skew"
+  (condition "A.NetClass == 'USB90'")
+  (constraint skew (max 8mm) (within_diff_pairs)))
+# power nets into the 0.5 mm pads of the charger / LDO / protection: the owner's 0.2 mm minimum inside their courtyards
+(rule "power_neckdown_at_fine_pads"
+  (condition "A.NetClass == 'Power' && (A.intersectsCourtyard('U*') || A.intersectsCourtyard('Q*'))")
+  (constraint track_width (min 0.2mm)))
+# GND pads of the chips and connectors solid to the pours (fine-pitch pins starve the spokes of a relief); the 0402 /
+# 0603 passives keep the template's narrow reliefs (reflow balance)
+# the SOD-923 TVS of the CC lines: their GND pad is too small for a relief between the receptacle pins (starved)
+(rule "gnd_tvs_solid"
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('D9') || A.memberOfFootprint('D10'))")
+  (constraint zone_connection solid))
+(rule "gnd_ic_solid"
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('U*') || A.memberOfFootprint('J*') || A.memberOfFootprint('Q*'))")
+  (constraint zone_connection solid))

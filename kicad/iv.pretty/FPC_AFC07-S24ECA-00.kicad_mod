@@ -1,0 +1,276 @@
+(footprint "FPC_AFC07-S24ECA-00"
+	(version 20260206)
+	(generator "zeroerrata")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JUSHUO AFC07-S24ECA-00 FPC connector, 24 pins 0.5 mm, slide lock, top contact (LCSC C262643 land pattern, pins on an exact 0.5 mm pitch, 0.28 mm pads); opening at +y")
+	(property "Reference" "REF**"
+		(at 0 -3.065935 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FPC-SMD_AFC07-S24ECA-00"
+		(at 0 5.99999 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.000007 4.79999)
+		(end -8.999957 -1.460017)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.000007 4.79999)
+		(end 9.000007 4.79999)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.999957 -1.460017)
+		(end -6.199962 -1.460017)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.1921 4.8)
+		(end -8.1997 3.2109)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "628fe557-884f-57c4-99cf-c0ed52620320")
+	)
+	(fp_line
+		(start 6.200064 -1.460017)
+		(end 9.000058 -1.460017)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.1924 3.201)
+		(end 8.2 4.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7896ee49-275e-522b-8a79-b3902da32062")
+	)
+	(fp_line
+		(start 9.000058 -1.460017)
+		(end 9.000007 4.79999)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_circle
+		(center -8.800008 -1.055014)
+		(end -8.770011 -1.055014)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.799957 4.56499) (xy -8.799957 -1.085012) (xy 8.800033 -1.085012) (xy 8.800033 4.56499)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -5.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -4.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -4.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -3.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -3.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -2.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at -2.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -1.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -1.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at -0.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at -0.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "13" smd rect
+		(at 0.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "14" smd rect
+		(at 0.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "15" smd rect
+		(at 1.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "16" smd rect
+		(at 1.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "17" smd rect
+		(at 2.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "18" smd rect
+		(at 2.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "19" smd rect
+		(at 3.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "20" smd rect
+		(at 3.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "21" smd rect
+		(at 4.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "22" smd rect
+		(at 4.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "23" smd rect
+		(at 5.25 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "24" smd rect
+		(at 5.75 -1.265936 180)
+		(size 0.28 1.199998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "MP" smd rect
+		(at -7.400925 1.265936)
+		(size 2.199996 3.299993)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "MP" smd rect
+		(at 7.400925 1.259332 180)
+		(size 2.199996 3.299993)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(embedded_fonts no)
+)

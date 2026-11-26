@@ -1,0 +1,78 @@
+net,class,target,kind,side,x_mm,y_mm,size_mm
++3V3,power / ground,J3.1,connector pad,B,105.365,68.27,0.787
++BATT,power / ground,J2.1,component pad,B,106.9,85.0,0.6
+/E-paper/EPD_PWR_N,power / ground,U5.33,component pad,B,131.25,110.675,0.3
+/MCU/VBAT_ADC,power / ground,U5.9,component pad,B,127.75,99.325,0.3
+/MCU/VBAT_MEAS_EN,power / ground,Q3.1,component pad,B,107.862,78.75,0.6
+/MCU/VBUS_DET,power / ground,U5.53,component pad,B,121.825,106.75,0.3
+/MCU/VREFP,power / ground,FB1.1,component pad,B,133.8,94.062,0.5
+/Power/BATT_FET_D,power / ground,Q1.2,component pad,B,103.6,93.538,0.6
+/Power/BATT_N,power / ground,Q1.1,component pad,B,104.55,93.538,0.6
+EPD_3V3,power / ground,Q4.3,component pad,B,141.938,107.6,0.6
+GND,power / ground,J1.SH,through-hole pad,F,131.82,141.95,1.0
+VBUS,power / ground,J1.A4,component pad,B,129.95,136.855,0.6
+VSYS,power / ground,U4.1,component pad,B,109.462,112.35,0.6
+/E-paper/EPD_RST,critical,U5.42,component pad,B,126.75,110.675,0.3
+/E-paper/EPD_SCK,critical,U5.21,component pad,B,133.175,103.25,0.3
+/MCU/BOOT0,critical,TP1.1,test point,B,110.2,68.6,1.0
+/MCU/NRST,critical,TP2.1,test point,B,129.4,93.4,1.0
+/MCU/OSC32_IN,critical,U5.3,component pad,B,124.75,99.325,0.3
+/MCU/OSC32_OUT,critical,U5.4,component pad,B,125.25,99.325,0.3
+/MCU/OSC_IN,critical,U5.5,component pad,B,125.75,99.325,0.3
+/MCU/OSC_OUT,critical,U5.6,component pad,B,126.25,99.325,0.3
+/MCU/SWCLK,critical,J3.4,connector pad,B,106.635,67.0,0.787
+/MCU/SWDIO,critical,J3.2,connector pad,B,106.635,68.27,0.787
+/MCU/USB_D+,critical,U1.3,component pad,B,117.3,128.637,0.6
+/MCU/USB_D-,critical,U1.1,component pad,B,119.2,128.637,0.6
+/E-paper/EPD_BUSY,signal,U5.41,component pad,B,127.25,110.675,0.3
+/E-paper/EPD_CS,signal,U5.57,component pad,B,121.825,104.75,0.3
+/E-paper/EPD_DC,signal,U5.37,component pad,B,129.25,110.675,0.3
+/E-paper/EPD_GDR,signal,Q5.1,component pad,B,138.713,122.25,0.45
+/E-paper/EPD_MOSI,signal,U5.23,component pad,B,133.175,104.25,0.3
+/E-paper/EPD_PUMP,signal,D5.1,component pad,B,138.75,127.8,0.7
+/E-paper/EPD_RESE,signal,Q5.2,component pad,B,138.713,120.95,0.45
+/E-paper/EPD_SW,signal,D7.2,component pad,B,146.2,119.75,0.7
+/E-paper/EPD_VGH,signal,D7.1,component pad,B,146.2,123.05,0.7
+/E-paper/EPD_VGL,signal,D5.2,component pad,B,142.05,127.8,0.7
+/Keys and LEDs/BTN1,signal,U5.51,component pad,B,121.825,107.75,0.3
+/Keys and LEDs/BTN2,signal,U5.52,component pad,B,121.825,107.25,0.3
+/Keys and LEDs/BTN3,signal,U5.25,component pad,B,133.175,105.25,0.3
+/Keys and LEDs/BTN4,signal,U5.14,component pad,B,130.25,99.325,0.3
+/Keys and LEDs/LED_BLUE,signal,U5.54,component pad,B,121.825,106.25,0.3
+/Keys and LEDs/LED_GREEN,signal,U5.56,component pad,B,121.825,105.25,0.3
+/Keys and LEDs/LED_RED,signal,U5.58,component pad,B,121.825,104.25,0.3
+/MCU/CHG_PG,signal,U5.62,component pad,B,121.825,102.25,0.3
+/MCU/CHG_STAT,signal,D1.1,component pad,F,115.213,51.75,0.425
+/MCU/SWO,signal,J3.6,connector pad,B,106.635,65.73,0.787
+/MCU/TAMP_IN,signal,J4.1,component pad,B,148.0,90.0,1.5
+/MCU/UART_RX,signal,TP4.1,test point,B,149.5,96.5,1.0
+/MCU/UART_TX,signal,TP3.1,test point,B,147.0,96.5,1.0
+Net-(D1-A),signal,D1.2,component pad,F,116.787,51.75,0.425
+Net-(D10-K),signal,J1.B5,component pad,B,125.75,136.855,0.3
+Net-(D2-A),signal,D2.2,component pad,F,122.787,51.75,0.425
+Net-(D3-A),signal,D3.2,component pad,F,131.387,51.75,0.425
+Net-(D4-A),signal,D4.2,component pad,F,137.387,51.75,0.425
+Net-(D9-K),signal,J1.A5,component pad,B,128.75,136.855,0.3
+Net-(J5-Pin_1),signal,C34.2,component pad,B,144.4,114.35,0.45
+Net-(J5-Pin_20),signal,C30.2,component pad,B,124.175,116.3,0.425
+Net-(J5-Pin_3),signal,C33.2,component pad,B,139.125,113.4,0.425
+Net-(J5-Pin_5),signal,C32.2,component pad,B,134.125,113.4,0.425
+Net-(J5-Pin_7),signal,C31.2,component pad,B,131.125,113.4,0.425
+Net-(Q1-G1),signal,Q1.6,component pad,B,104.55,91.263,0.6
+Net-(Q1-G2),signal,Q1.4,component pad,B,102.65,91.263,0.6
+Net-(Q2-D),signal,Q2.3,component pad,B,105.338,77.8,0.6
+Net-(Q2-G),signal,Q3.3,component pad,B,109.737,77.8,0.6
+Net-(Q4-G),signal,Q4.1,component pad,B,140.062,108.55,0.6
+Net-(R24-Pad2),signal,SW1.1,component pad,F,101.575,111.85,0.75
+Net-(R25-Pad2),signal,SW2.1,component pad,F,101.575,118.35,0.75
+Net-(R26-Pad2),signal,SW3.1,component pad,F,147.425,118.35,0.75
+Net-(R27-Pad2),signal,SW4.1,component pad,F,147.425,111.85,0.75
+Net-(SW5-B),signal,SW5.2,component pad,B,104.05,107.45,0.6
+Net-(U2-EN2),signal,R7.2,component pad,B,113.0,99.69,0.255
+Net-(U2-ILIM),signal,R6.1,component pad,B,111.0,104.09,0.255
+Net-(U2-ISET),signal,R5.1,component pad,B,107.0,104.89,0.255
+Net-(U2-TS),signal,TH1.1,component pad,B,113.49,88.0,0.255
+Net-(U3-CS),signal,U3.2,component pad,B,106.862,92.2,0.6
+Net-(U3-VCC),signal,U3.5,component pad,B,109.138,92.2,0.6
+Net-(U5-VCAP),signal,U5.30,component pad,B,133.175,107.75,0.3
+VBKP,signal,BT1.1,component pad,B,107.325,123.4,0.45
