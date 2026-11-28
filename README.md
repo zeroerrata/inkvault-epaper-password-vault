@@ -97,6 +97,13 @@ Full resolution: [isometric view](images/renders/hero_iso.png), [top side](image
 2. For assembly, use `fabrication/bom_jlcpcb.csv` and `fabrication/cpl_jlcpcb.csv` (JLCPCB format) or the KiCad-format `bom.csv` / `pos.csv`.
 3. Check part stock and the footprints against the current data sheets before you order.
 
+## Changes from rev 1
+
+- C39, 100 nF, added right beside the e-paper booster diode D7: the booster's switching loop now closes at the diode instead of at the panel connector (loop inductance 11.9 nH down to 3.7 nH, from the routed copper).
+- C4 on the charger's battery pin goes from 1 uF to 10 uF (same land), inside the 4.7-47 uF the charger's data sheet asks for.
+- Assembly data: the JLCPCB placement file turns the yellow and red LEDs D1 and D4 by 0 degrees instead of 180. Their LCSC footprints number the anode as pin 1, so the rev 1 file would have had JLCPCB place them reversed: check the LEDs in the placement preview of any rev 1 order.
+- Layout tidied after the design review: eight resistors turned so their pads face their links, small track jogs straightened and vias put on their track's line; every other net keeps its rev 1 routing.
+
 ## Known issues
 
 Found by the design review of this release; boards built from these files carry them:
