@@ -844,12 +844,12 @@
     ]
   ],
   "text_variables": {
-    "GIT_HASH": "2773402",
-    "RELEASE_DATE": "2026-11-26",
-    "RELEASE_TAG": "rev 1",
-    "REVISION": "1",
+    "GIT_HASH": "b5471bf",
+    "RELEASE_DATE": "2026-11-28",
+    "RELEASE_TAG": "rev 2",
+    "REVISION": "2",
     "URL": "https://zeroerrata.eu",
-    "ISSUE_DATE": "2026-11-26",
+    "ISSUE_DATE": "2026-11-28",
     "LICENSE": "CERN-OHL-P-2.0",
     "BUILD_ID": ""
   },

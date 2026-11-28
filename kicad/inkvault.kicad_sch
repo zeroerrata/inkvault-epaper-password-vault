@@ -866,7 +866,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "35b485f0-e635-456f-97bc-5c4bc61f4145")
+		(uuid "84689cd7-6341-4a8a-989e-e30601d18327")
 	)
 	(wire
 		(pts
@@ -876,7 +876,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d142a279-1f09-4ba5-aa76-c634e4ae451e")
+		(uuid "03990c7b-d14c-49b8-a8ae-e9d4352483b6")
 	)
 	(wire
 		(pts
@@ -886,7 +886,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5a3f23c-38ce-4fe5-83d1-5c52b113f012")
+		(uuid "b206b6df-3ac4-4700-a63f-f65c20f25c52")
 	)
 	(wire
 		(pts
@@ -896,7 +896,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e05d992d-6ffb-4bb3-b08b-2ab3721c96e1")
+		(uuid "71562102-80a1-4ee6-9f56-31fb9fc31315")
 	)
 	(wire
 		(pts
@@ -906,7 +906,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b2e17269-e6a4-4905-9b55-c653b589f107")
+		(uuid "434c5994-9273-4c7b-a35f-262bb7284735")
 	)
 	(wire
 		(pts
@@ -916,7 +916,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "07d1211b-44c3-4f0d-832c-1a8447c765c4")
+		(uuid "66ff2afc-b5fa-4eca-bed7-469bb1214ab4")
 	)
 	(wire
 		(pts
@@ -926,7 +926,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "84689cd7-6341-4a8a-989e-e30601d18327")
+		(uuid "377dcf11-ef62-41f6-894a-5c95f28c4a72")
 	)
 	(wire
 		(pts
@@ -936,7 +936,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "03990c7b-d14c-49b8-a8ae-e9d4352483b6")
+		(uuid "64540c9f-df7d-479c-bc98-d08f12ba7b28")
 	)
 	(wire
 		(pts
@@ -946,7 +946,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b206b6df-3ac4-4700-a63f-f65c20f25c52")
+		(uuid "e5faee17-77f9-4e07-9ac4-64d7e0396fa1")
 	)
 	(wire
 		(pts
@@ -956,7 +956,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "71562102-80a1-4ee6-9f56-31fb9fc31315")
+		(uuid "470212fe-adca-4a75-a0fa-5e0469a3ef49")
 	)
 	(wire
 		(pts
@@ -966,7 +966,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "434c5994-9273-4c7b-a35f-262bb7284735")
+		(uuid "9646090d-19b5-4347-af66-c1caa701fa0d")
 	)
 	(wire
 		(pts
@@ -976,7 +976,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "66ff2afc-b5fa-4eca-bed7-469bb1214ab4")
+		(uuid "6ff31e6d-bd27-4777-8fa6-b7aaeb281ece")
 	)
 	(wire
 		(pts
@@ -986,7 +986,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "377dcf11-ef62-41f6-894a-5c95f28c4a72")
+		(uuid "b203072a-5621-4ec6-89ec-7af77e36f84d")
 	)
 	(wire
 		(pts
@@ -996,7 +996,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "64540c9f-df7d-479c-bc98-d08f12ba7b28")
+		(uuid "97dfa6e7-063f-413a-b8fd-66ba03e02836")
 	)
 	(wire
 		(pts
@@ -1006,7 +1006,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e5faee17-77f9-4e07-9ac4-64d7e0396fa1")
+		(uuid "7284ba5a-1a48-417e-9f52-8ecf5d147190")
 	)
 	(wire
 		(pts
@@ -1016,7 +1016,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "470212fe-adca-4a75-a0fa-5e0469a3ef49")
+		(uuid "02bd00e2-6b2e-4d26-8165-1cac93247c9a")
 	)
 	(wire
 		(pts
@@ -1026,7 +1026,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9646090d-19b5-4347-af66-c1caa701fa0d")
+		(uuid "2f93bbfe-13ad-44a9-ba11-7d345f1e0599")
 	)
 	(wire
 		(pts
@@ -1036,7 +1036,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6ff31e6d-bd27-4777-8fa6-b7aaeb281ece")
+		(uuid "814c6e3a-d6b0-47cd-8ffd-6d6ffd253c5b")
 	)
 	(wire
 		(pts
@@ -1046,7 +1046,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b203072a-5621-4ec6-89ec-7af77e36f84d")
+		(uuid "2a52381c-9e91-45ac-a375-f5938aaf456b")
 	)
 	(wire
 		(pts
@@ -1056,7 +1056,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "97dfa6e7-063f-413a-b8fd-66ba03e02836")
+		(uuid "fae52921-4993-44ef-8361-3aab421280da")
 	)
 	(wire
 		(pts
@@ -1066,7 +1066,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7284ba5a-1a48-417e-9f52-8ecf5d147190")
+		(uuid "ca2c94c2-ea96-4e3d-beb3-d96fb0876313")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -1078,7 +1078,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "02bd00e2-6b2e-4d26-8165-1cac93247c9a")
+		(uuid "b811dc48-27ef-4a56-9bcc-9dd92b9b33fb")
 		(property "Reference" "H1"
 			(at 35.56 215.9 0)
 			(show_name no)
@@ -1176,7 +1176,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2f93bbfe-13ad-44a9-ba11-7d345f1e0599")
+		(uuid "488c482d-bb04-4005-beba-4fc0f9620dff")
 		(property "Reference" "H2"
 			(at 48.26 215.9 0)
 			(show_name no)
@@ -1274,7 +1274,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "814c6e3a-d6b0-47cd-8ffd-6d6ffd253c5b")
+		(uuid "00871764-e1ac-42c1-8399-dd25fa212607")
 		(property "Reference" "H3"
 			(at 60.96 215.9 0)
 			(show_name no)
@@ -1372,7 +1372,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2a52381c-9e91-45ac-a375-f5938aaf456b")
+		(uuid "12d63a55-1fc5-4e15-b743-1eda98ccdfd4")
 		(property "Reference" "H4"
 			(at 73.66 215.9 0)
 			(show_name no)
@@ -1470,7 +1470,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fae52921-4993-44ef-8361-3aab421280da")
+		(uuid "1cd17d2c-b39b-4112-b5e7-c3aa23b94eeb")
 		(property "Reference" "FID1"
 			(at 35.56 241.3 0)
 			(show_name no)
@@ -1568,7 +1568,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ca2c94c2-ea96-4e3d-beb3-d96fb0876313")
+		(uuid "a75e5cf3-2c64-4532-b1c7-0868e026c1e4")
 		(property "Reference" "FID2"
 			(at 45.72 241.3 0)
 			(show_name no)
@@ -1666,7 +1666,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b811dc48-27ef-4a56-9bcc-9dd92b9b33fb")
+		(uuid "9a4f598f-cf46-438c-926e-cb65daf0ecff")
 		(property "Reference" "FID3"
 			(at 55.88 241.3 0)
 			(show_name no)
@@ -1764,7 +1764,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "488c482d-bb04-4005-beba-4fc0f9620dff")
+		(uuid "c5ddc99d-f4c3-42db-b970-1449b24ed5be")
 		(property "Reference" "FID4"
 			(at 66.04 241.3 0)
 			(show_name no)
@@ -1862,7 +1862,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "00871764-e1ac-42c1-8399-dd25fa212607")
+		(uuid "d3a95cb1-14bf-442b-af03-44f22d5c1792")
 		(property "Reference" "FID5"
 			(at 76.2 241.3 0)
 			(show_name no)
@@ -1960,7 +1960,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "12d63a55-1fc5-4e15-b743-1eda98ccdfd4")
+		(uuid "28059d2f-568c-4fb5-8f70-9d7dade15028")
 		(property "Reference" "FID6"
 			(at 86.36 241.3 0)
 			(show_name no)
@@ -2057,7 +2057,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "1cd17d2c-b39b-4112-b5e7-c3aa23b94eeb")
+		(uuid "4b0a4195-62a5-4c6c-837a-84307081d5d1")
 	)
 	(text "Power: VBUS -> BQ24075 -> VSYS (5.5 V on USB / the cell) and +BATT (1S LiPo via DW01A + FS8205A);\nTPS7A0233 -> +3V3 (MCU, keys, LEDs) -> Q4 -> EPD_3V3 (panel and its booster).\nBoard: 55 x 94 mm, 4 layers (F / In1 GND / In2 +3V3 + GND / B), FR-4 1.6 mm, ENIG; panel on the front,\nelectronics on the back; JLCPCB PCBA on both sides."
 		(exclude_from_sim no)
@@ -2068,7 +2068,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "a75e5cf3-2c64-4532-b1c7-0868e026c1e4")
+		(uuid "214660cf-a67c-4012-80d1-d6d180cacd4c")
 	)
 	(sheet_instances
 		(path "/"

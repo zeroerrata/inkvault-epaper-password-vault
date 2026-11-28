@@ -10,10 +10,19 @@
 <p align="center"><b>A handheld, offline password vault and TOTP keychain: STM32C5, 2.9-inch three-colour e-paper, four keys, USB-C, LiPo.</b></p>
 
 <p align="center">
-  <img alt="rev 1" src="https://img.shields.io/badge/release-rev%201-1f6feb">
+  <img alt="rev 2" src="https://img.shields.io/badge/release-rev%202-1f6feb">
   <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-314cb6">
   <img alt="CERN-OHL-P-2.0" src="https://img.shields.io/badge/licence-CERN--OHL--P--2.0-2ea44f">
   <img alt="4 layers" src="https://img.shields.io/badge/layers-4-555">
+</p>
+
+<p align="center">
+  <a href="images/renders/hero_iso.png"><img src="images/renders/hero_iso_1200.webp" alt="InkVault: offline e-paper password vault: 3D render of the board, isometric view" width="820"></a>
+</p>
+
+<p align="center">
+  <a href="images/renders/top.png"><img src="images/renders/top_1200.webp" alt="InkVault: offline e-paper password vault: 3D render of the board, top side" width="400"></a>
+  <a href="images/renders/bottom.png"><img src="images/renders/bottom_1200.webp" alt="InkVault: offline e-paper password vault: 3D render of the board, bottom side" width="400"></a>
 </p>
 
 ## About
@@ -37,8 +46,8 @@ The e-paper panel sits on the front in portrait, glued on; its flat cable wraps 
 |---|---|
 | Board | 55.0 x 94.0 mm, 4 copper layers, 1.6 mm |
 | Finish | ENIG |
-| Parts | 120 |
-| Release | rev 1, 2026-11-26 |
+| Parts | 121 |
+| Release | rev 2, 2026-11-28 |
 | MCU | STM32C5A3RGT6, LQFP-64 |
 | Display | 2.9-inch 296 x 128 B / W / R e-paper, SSD1680 |
 | USB | USB-C, USB 2.0 full-speed device, power sink |
@@ -59,6 +68,12 @@ Predictions from the design data: a power budget per use case at 25 C, a steady-
 - While charging at 189 mA from USB the cell area stays at about 40 C at the worst corner of the input ranges, 5 C below the 45 C charging limit of a LiPo cell.
 - USB full-speed eye: 27 % margin to the mask with the routed pair (90 ohm differential on the bottom layer).
 
+## Renders
+
+<p align="center"><img src="images/renders/low_1200.webp" alt="InkVault: offline e-paper password vault: 3D render of the board, low-angle view" width="600"></p>
+
+Full resolution: [isometric view](images/renders/hero_iso.png), [top side](images/renders/top.png), [bottom side](images/renders/bottom.png), [low-angle view](images/renders/low.png).
+
 ## Files
 
 | Folder | Contents |
@@ -67,7 +82,7 @@ Predictions from the design data: a power budget per use case at 25 C, a steady-
 | [`docs/`](docs) | [schematic.pdf](docs/schematic.pdf), [board_layers.pdf](docs/board_layers.pdf) |
 | [`fabrication/`](fabrication) | Gerber and drill files (zip), bill of materials, pick-and-place |
 | [`images/`](images) | renders and copper layer pictures |
-| [`analysis/`](analysis) | simulation and analysis results: bringup, coupled, dfm, dft, emc, esd, eye, hotloop, hv, pdn, power, retpath, seq, spice, thermal |
+| [`analysis/`](analysis) | simulation and analysis results: bringup, coupled, dfm, dft, emc, esd, eye, hotloop, hotplug, hv, pdn, pdn_step, polarity, power, retpath, seq, spice, thermal |
 
 ## Verification
 
