@@ -11,6 +11,7 @@
 	(lib (name "LED_SMD")(type "KiCad")(uri "${KIPRJMOD}/LED_SMD.pretty")(options "")(descr "LED_SMD with DFM silk / reliefs (tools/dfm_fix.py lib)"))
 	(lib (name "MountingHole")(type "KiCad")(uri "${KIPRJMOD}/MountingHole.pretty")(options "")(descr "MountingHole with DFM silk / reliefs (tools/dfm_fix.py lib)"))
 	(lib (name "Package_QFP")(type "KiCad")(uri "${KIPRJMOD}/Package_QFP.pretty")(options "")(descr "Package_QFP with DFM silk / reliefs (tools/dfm_fix.py lib)"))
+	(lib (name "Package_SON")(type "KiCad")(uri "${KIPRJMOD}/Package_SON.pretty")(options "")(descr "Package_SON with DFM silk / reliefs (tools/dfm_fix.py lib)"))
 	(lib (name "Package_TO_SOT_SMD")(type "KiCad")(uri "${KIPRJMOD}/Package_TO_SOT_SMD.pretty")(options "")(descr "Package_TO_SOT_SMD with DFM silk / reliefs (tools/dfm_fix.py lib)"))
 	(lib (name "Resistor_SMD")(type "KiCad")(uri "${KIPRJMOD}/Resistor_SMD.pretty")(options "")(descr "Resistor_SMD with DFM silk / reliefs (tools/dfm_fix.py lib)"))
 	(lib (name "TestPoint")(type "KiCad")(uri "${KIPRJMOD}/TestPoint.pretty")(options "")(descr "TestPoint with DFM silk / reliefs (tools/dfm_fix.py lib)"))

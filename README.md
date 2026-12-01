@@ -10,7 +10,7 @@
 <p align="center"><b>A handheld, offline password vault and TOTP keychain: STM32C5, 2.9-inch three-colour e-paper, four keys, USB-C, LiPo.</b></p>
 
 <p align="center">
-  <img alt="rev 2" src="https://img.shields.io/badge/release-rev%202-1f6feb">
+  <img alt="rev 3" src="https://img.shields.io/badge/release-rev%203-1f6feb">
   <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-314cb6">
   <img alt="CERN-OHL-P-2.0" src="https://img.shields.io/badge/licence-CERN--OHL--P--2.0-2ea44f">
   <img alt="4 layers" src="https://img.shields.io/badge/layers-4-555">
@@ -46,8 +46,8 @@ The e-paper panel sits on the front in portrait, glued on; its flat cable wraps 
 |---|---|
 | Board | 55.0 x 94.0 mm, 4 copper layers, 1.6 mm |
 | Finish | ENIG |
-| Parts | 121 |
-| Release | rev 2, 2026-11-28 |
+| Parts | 124 |
+| Release | rev 3, 2026-12-01 |
 | MCU | STM32C5A3RGT6, LQFP-64 |
 | Display | 2.9-inch 296 x 128 B / W / R e-paper, SSD1680 |
 | USB | USB-C, USB 2.0 full-speed device, power sink |
@@ -97,12 +97,11 @@ Full resolution: [isometric view of the bottom side](images/renders/hero_iso.png
 2. For assembly, use `fabrication/bom_jlcpcb.csv` and `fabrication/cpl_jlcpcb.csv` (JLCPCB format) or the KiCad-format `bom.csv` / `pos.csv`.
 3. Check part stock and the footprints against the current data sheets before you order.
 
-## Changes from rev 1
+## Changes from rev 2
 
-- C39, 100 nF, added right beside the e-paper booster diode D7: the booster's switching loop now closes at the diode instead of at the panel connector (loop inductance 11.9 nH down to 3.7 nH, from the routed copper).
-- C4 on the charger's battery pin goes from 1 uF to 10 uF (same land), inside the 4.7-47 uF the charger's data sheet asks for.
-- Assembly data: the JLCPCB placement file turns the yellow and red LEDs D1 and D4 by 0 degrees instead of 180. Their LCSC footprints number the anode as pin 1, so the rev 1 file would have had JLCPCB place them reversed: check the LEDs in the placement preview of any rev 1 order.
-- Layout tidied after the design review: eight resistors turned so their pads face their links, small track jogs straightened and vias put on their track's line; every other net keeps its rev 1 routing.
+- Battery charge window: a 10 k NTC with B 4050 K and 150 k in parallel on the charger's TS pin limit charging to about 0-46 C (the cell allows 0-45 C).
+- Battery protector: TI BQ29700 instead of the DW01A: over-charge 4.275 V (above the charger's maximum regulation), over-discharge 2.80 V. Firmware note: stop at a 3.10 V battery reading, enter Shutdown, wake on USB.
+- Matte black solder mask, ZeroErrata logo on both sides and a copper logo in the bottom ground pour.
 
 ## Known issues
 
@@ -112,6 +111,8 @@ Found by the design review of this release; boards built from these files carry 
 - Open the MCU configuration once in STM32CubeMX before writing firmware: the USB 48 MHz clock and the alternate-function numbers of this new family were checked against the part's pin table, not against the official configuration database, which did not have the STM32C5 yet.
 - The four thermal vias in the charger's exposed pad are specified filled and capped (IPC-4761 type VII), a paid option at most fabs; it applies to every via of the order.
 - USB-C and the slide switch sit at the board edge: order assembly with process rails or as a panel.
+- At the charger's threshold tolerance corner the hot cut-off can be up to about 50 C; charge the device at room temperature. A firmware charge gate needs a re-placement of the MCU corner (planned for rev 4).
+- Standby current about 11.4 uA typical with the BQ29700.
 
 ## Notes
 

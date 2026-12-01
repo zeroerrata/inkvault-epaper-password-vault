@@ -29,7 +29,7 @@ VSYS,power / ground,U4.1,component pad,B,109.462,112.35,0.6
 /E-paper/EPD_DC,signal,U5.37,component pad,B,129.25,110.675,0.3
 /E-paper/EPD_GDR,signal,Q5.1,component pad,B,138.713,122.25,0.45
 /E-paper/EPD_MOSI,signal,U5.23,component pad,B,133.175,104.25,0.3
-/E-paper/EPD_PUMP,signal,D5.1,component pad,B,138.75,127.8,0.7
+/E-paper/EPD_PUMP,signal,D6.2,component pad,B,149.05,127.6,0.7
 /E-paper/EPD_RESE,signal,Q5.2,component pad,B,138.713,120.95,0.45
 /E-paper/EPD_SW,signal,D7.2,component pad,B,146.2,119.75,0.7
 /E-paper/EPD_VGH,signal,D7.1,component pad,B,146.2,123.05,0.7
@@ -47,6 +47,7 @@ VSYS,power / ground,U4.1,component pad,B,109.462,112.35,0.6
 /MCU/TAMP_IN,signal,J4.1,component pad,B,148.0,90.0,1.5
 /MCU/UART_RX,signal,TP4.1,test point,B,149.5,96.5,1.0
 /MCU/UART_TX,signal,TP3.1,test point,B,147.0,96.5,1.0
+/Power/TS,signal,R33.1,component pad,B,113.49,86.81,0.255
 Net-(D1-A),signal,D1.2,component pad,F,116.787,51.75,0.425
 Net-(D10-K),signal,J1.B5,component pad,B,125.75,136.855,0.3
 Net-(D2-A),signal,D2.2,component pad,F,122.787,51.75,0.425
@@ -71,8 +72,7 @@ Net-(SW5-B),signal,SW5.2,component pad,B,104.05,107.45,0.6
 Net-(U2-EN2),signal,R7.2,component pad,B,113.0,99.69,0.255
 Net-(U2-ILIM),signal,R6.1,component pad,B,111.0,104.09,0.255
 Net-(U2-ISET),signal,R5.1,component pad,B,107.0,104.89,0.255
-Net-(U2-TS),signal,TH1.1,component pad,B,113.49,88.0,0.255
-Net-(U3-CS),signal,U3.2,component pad,B,106.862,92.2,0.6
-Net-(U3-VCC),signal,U3.5,component pad,B,109.138,92.2,0.6
+Net-(U3-BAT),signal,C5.2,component pad,B,111.48,91.2,0.26
+Net-(U3-V-),signal,R9.1,component pad,B,107.49,95.0,0.255
 Net-(U5-VCAP),signal,U5.30,component pad,B,133.175,107.75,0.3
 VBKP,signal,BT1.1,component pad,B,107.325,123.4,0.45
